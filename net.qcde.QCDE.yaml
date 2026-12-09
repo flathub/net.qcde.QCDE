@@ -123,7 +123,7 @@ modules:
         sha256: 94d8eba069e8f387d7f9d307eb49325997ad237bc13681cb5ccfc2fb455e396f
       - type: file
         url: https://raw.githubusercontent.com/IgeNiaI/QCDE/refs/heads/master/AppResources/Flatpak/net.qcde.QCDE.metainfo.xml
-        sha256: 7f8af4473388d12b08f7ca383c4d91362777872b708825c9ef9ee656fa803643
+        sha256: 6b492a81c63f953f672b566cb55002109d521d8c23104c5fdfe82200da6cf9bc
       - type: file
         url: https://raw.githubusercontent.com/IgeNiaI/QCDE/refs/heads/master/AppResources/Flatpak/net.qcde.QCDE.128.png
         sha256: c5884be4042404cf44834f3bd4dade1c41280366800ccd8c84c0e9fd4973f846
